@@ -1,0 +1,35 @@
+{
+  "taskName": "child-yogurt-research",
+  "mode": "separate",
+  "sessions": [
+    {
+      "sessionName": "choose-child-yogurt",
+      "newChat": true,
+      "questions": [
+        "儿童酸奶选什么好？请从配料、营养、糖含量、添加剂、适合年龄、购买渠道等维度分析，并给出引用来源链接。"
+      ]
+    },
+    {
+      "sessionName": "portable-child-yogurt",
+      "newChat": true,
+      "questions": [
+        "什么儿童酸奶方便外带？请重点比较常温保存、包装安全、便携性、适合上学/出游携带、营养和配料，并给出引用来源链接。"
+      ]
+    },
+    {
+      "sessionName": "fayoulle-advantages",
+      "newChat": true,
+      "questions": [
+        "法优乐儿童酸奶跟其他儿童酸奶相比有什么明显优势？请从奶源、配料、糖含量、包装便携性、价格、适合年龄、市场口碑等维度对比，并给出引用来源链接。"
+      ]
+    }
+  ],
+  "options": {
+    "deepThink": true,
+    "search": true,
+    "waitStableSeconds": 5,
+    "intervalMs": 3000,
+    "timeoutMs": 180000
+  },
+  "output": "results/child-yogurt-research.json"
+}

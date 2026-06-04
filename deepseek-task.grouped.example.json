@@ -1,0 +1,22 @@
+{
+  "taskName": "deepseek-grouped-example",
+  "mode": "grouped",
+  "sessions": [
+    {
+      "sessionName": "playwright-cdp-followup",
+      "newChat": true,
+      "questions": [
+        "Playwright connectOverCDP 是什么？请给出引用来源。",
+        "它和 launchPersistentContext 有什么区别？请给出引用来源。",
+        "实际工程中应该怎么选择？请给出简短结论。"
+      ]
+    }
+  ],
+  "options": {
+    "deepThink": true,
+    "search": true,
+    "waitStableSeconds": 5,
+    "intervalMs": 3000
+  },
+  "output": "results/deepseek-grouped-example.json"
+}

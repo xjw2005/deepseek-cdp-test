@@ -1,0 +1,21 @@
+{
+  "taskName": "deepseek-milestone2-live",
+  "mode": "separate",
+  "sessions": [
+    {
+      "sessionName": "milestone2-live",
+      "newChat": true,
+      "questions": [
+        "请开启深度思考和智能搜索，用一句话说明 CDP 是什么，并给出引用来源。"
+      ]
+    }
+  ],
+  "options": {
+    "deepThink": true,
+    "search": true,
+    "waitStableSeconds": 3,
+    "intervalMs": 500,
+    "timeoutMs": 90000
+  },
+  "output": "results/deepseek-milestone2-live.json"
+}

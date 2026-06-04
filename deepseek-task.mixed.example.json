@@ -1,0 +1,29 @@
+{
+  "taskName": "deepseek-mixed-example",
+  "mode": "mixed",
+  "sessions": [
+    {
+      "sessionName": "playwright",
+      "newChat": true,
+      "questions": [
+        "Playwright 的 CDP 连接能力是什么？请给出引用来源。",
+        "Playwright 如何复用登录态？请给出工程建议。"
+      ]
+    },
+    {
+      "sessionName": "puppeteer",
+      "newChat": true,
+      "questions": [
+        "Puppeteer 的 CDP 连接能力是什么？请给出引用来源。",
+        "Puppeteer 如何复用登录态？请给出工程建议。"
+      ]
+    }
+  ],
+  "options": {
+    "deepThink": true,
+    "search": true,
+    "waitStableSeconds": 5,
+    "intervalMs": 3000
+  },
+  "output": "results/deepseek-mixed-example.json"
+}

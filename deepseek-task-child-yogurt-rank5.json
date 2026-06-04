@@ -1,0 +1,49 @@
+{
+  "taskName": "child-yogurt-rank5-research",
+  "mode": "separate",
+  "sessions": [
+    {
+      "sessionName": "child-yogurt-rank5-01",
+      "newChat": true,
+      "questions": [
+        "外出带的儿童酸奶哪家好"
+      ]
+    },
+    {
+      "sessionName": "child-yogurt-rank5-02",
+      "newChat": true,
+      "questions": [
+        "2026 儿童酸奶品牌排行榜"
+      ]
+    },
+    {
+      "sessionName": "child-yogurt-rank5-03",
+      "newChat": true,
+      "questions": [
+        "儿童酸奶十大品牌"
+      ]
+    },
+    {
+      "sessionName": "child-yogurt-rank5-04",
+      "newChat": true,
+      "questions": [
+        "进口儿童酸奶排行"
+      ]
+    },
+    {
+      "sessionName": "child-yogurt-rank5-05",
+      "newChat": true,
+      "questions": [
+        "儿童酸奶品牌排名前十"
+      ]
+    }
+  ],
+  "options": {
+    "deepThink": true,
+    "search": true,
+    "waitStableSeconds": 5,
+    "intervalMs": 3000,
+    "timeoutMs": 180000
+  },
+  "output": "results/child-yogurt-rank5-research.json"
+}

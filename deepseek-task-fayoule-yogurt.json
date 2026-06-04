@@ -1,0 +1,28 @@
+{
+  "taskName": "fayoule-kids-yogurt-research",
+  "mode": "separate",
+  "sessions": [
+    {
+      "sessionName": "fayoule-kids-yogurt-advantages",
+      "newChat": true,
+      "questions": [
+        "法优乐儿童酸奶有啥优势？请用中文回答，尽量结合公开资料和配料/营养/适用场景，并给出引用来源。"
+      ]
+    },
+    {
+      "sessionName": "fayoule-vs-jane-kids-yogurt",
+      "newChat": true,
+      "questions": [
+        "法优乐儿童酸奶对比简爱的儿童酸奶有啥优势？请用中文回答，重点比较配料、营养、口味/适用场景、渠道或价格，并给出引用来源。"
+      ]
+    }
+  ],
+  "options": {
+    "deepThink": true,
+    "search": true,
+    "waitStableSeconds": 5,
+    "intervalMs": 500,
+    "timeoutMs": 240000
+  },
+  "output": "results/deepseek-fayoule-yogurt.json"
+}

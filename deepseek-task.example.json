@@ -1,0 +1,27 @@
+{
+  "taskName": "deepseek-research-example",
+  "mode": "separate",
+  "sessions": [
+    {
+      "sessionName": "playwright-cdp",
+      "newChat": true,
+      "questions": [
+        "Playwright connectOverCDP 是什么？请给出引用来源。"
+      ]
+    },
+    {
+      "sessionName": "chrome-devtools-protocol",
+      "newChat": true,
+      "questions": [
+        "Chrome DevTools Protocol 是什么？请给出引用来源。"
+      ]
+    }
+  ],
+  "options": {
+    "deepThink": true,
+    "search": true,
+    "waitStableSeconds": 5,
+    "intervalMs": 3000
+  },
+  "output": "results/deepseek-research-example.json"
+}

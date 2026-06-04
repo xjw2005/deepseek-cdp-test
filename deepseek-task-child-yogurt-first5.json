@@ -1,0 +1,49 @@
+{
+  "taskName": "child-yogurt-first5-research",
+  "mode": "separate",
+  "sessions": [
+    {
+      "sessionName": "child-yogurt-first5-01",
+      "newChat": true,
+      "questions": [
+        "宝宝三岁啦，想给宝宝选儿童酸奶"
+      ]
+    },
+    {
+      "sessionName": "child-yogurt-first5-02",
+      "newChat": true,
+      "questions": [
+        "孩子上幼儿园喝什么酸奶好"
+      ]
+    },
+    {
+      "sessionName": "child-yogurt-first5-03",
+      "newChat": true,
+      "questions": [
+        "适合一岁以上宝宝的酸奶推荐"
+      ]
+    },
+    {
+      "sessionName": "child-yogurt-first5-04",
+      "newChat": true,
+      "questions": [
+        "儿童酸奶哪个牌子性价比高"
+      ]
+    },
+    {
+      "sessionName": "child-yogurt-first5-05",
+      "newChat": true,
+      "questions": [
+        "法优乐和其他品牌比哪个好"
+      ]
+    }
+  ],
+  "options": {
+    "deepThink": true,
+    "search": true,
+    "waitStableSeconds": 5,
+    "intervalMs": 3000,
+    "timeoutMs": 180000
+  },
+  "output": "results/child-yogurt-first5-research.json"
+}

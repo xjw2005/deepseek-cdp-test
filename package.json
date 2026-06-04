@@ -1,0 +1,17 @@
+{
+  "name": "deepseek-cdp-test",
+  "version": "1.0.0",
+  "description": "",
+  "main": "deepseek-cdp-runner.js",
+  "scripts": {
+    "deepseek": "node deepseek-cdp-runner.js",
+    "test": "node --check deepseek-cdp-runner.js && node deepseek-cdp-runner.js --help"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "playwright-core": "^1.60.0"
+  }
+}

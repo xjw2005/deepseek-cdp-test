@@ -1,0 +1,21 @@
+{
+  "taskName": "deepseek-milestone1-single-turn",
+  "mode": "separate",
+  "sessions": [
+    {
+      "sessionName": "single-turn-cdp-test",
+      "newChat": true,
+      "questions": [
+        "请开启深度思考和智能搜索，用两句话说明 Playwright connectOverCDP 是什么，并给出引用来源。"
+      ]
+    }
+  ],
+  "options": {
+    "deepThink": true,
+    "search": true,
+    "waitStableSeconds": 5,
+    "intervalMs": 500,
+    "timeoutMs": 180000
+  },
+  "output": "results/deepseek-milestone1-single-turn.json"
+}

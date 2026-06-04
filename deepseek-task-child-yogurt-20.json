@@ -1,0 +1,154 @@
+{
+  "taskName": "child-yogurt-20-research",
+  "mode": "separate",
+  "sessions": [
+    {
+      "sessionName": "child-yogurt-01",
+      "newChat": true,
+      "questions": [
+        "宝宝三岁啦，想给宝宝选儿童酸奶。请给出适合三岁宝宝的儿童酸奶选购建议和品牌推荐，并给出引用来源链接。"
+      ]
+    },
+    {
+      "sessionName": "child-yogurt-02",
+      "newChat": true,
+      "questions": [
+        "孩子上幼儿园喝什么酸奶好？请从营养、便携、保存、配料安全和适合年龄分析，并给出引用来源链接。"
+      ]
+    },
+    {
+      "sessionName": "child-yogurt-03",
+      "newChat": true,
+      "questions": [
+        "适合一岁以上宝宝的酸奶推荐。请从配料、糖含量、营养、适合年龄和购买渠道分析，并给出引用来源链接。"
+      ]
+    },
+    {
+      "sessionName": "child-yogurt-04",
+      "newChat": true,
+      "questions": [
+        "儿童酸奶哪个牌子性价比高？请对比主流品牌的价格、配料、营养和口碑，并给出引用来源链接。"
+      ]
+    },
+    {
+      "sessionName": "child-yogurt-05",
+      "newChat": true,
+      "questions": [
+        "法优乐和其他品牌比哪个好？请对比法优乐、简爱、卡士、认养一头牛等儿童酸奶品牌，并给出引用来源链接。"
+      ]
+    },
+    {
+      "sessionName": "child-yogurt-06",
+      "newChat": true,
+      "questions": [
+        "宝宝酸奶要看哪些配料？请说明哪些配料适合宝宝、哪些配料要谨慎，并给出引用来源链接。"
+      ]
+    },
+    {
+      "sessionName": "child-yogurt-07",
+      "newChat": true,
+      "questions": [
+        "出远门不方便带冷冻酸奶，有哪些常温酸奶推荐吗？请重点考虑便携、保质期、配料和适合年龄，并给出引用来源链接。"
+      ]
+    },
+    {
+      "sessionName": "child-yogurt-08",
+      "newChat": true,
+      "questions": [
+        "有糖的儿童酸奶就代表酸奶不好吗？请解释添加糖、天然乳糖、0蔗糖和代糖的区别，并给出引用来源链接。"
+      ]
+    },
+    {
+      "sessionName": "child-yogurt-09",
+      "newChat": true,
+      "questions": [
+        "儿童酸奶三岁以上的宝宝有哪些可以推荐？请给出品牌和选购理由，并给出引用来源链接。"
+      ]
+    },
+    {
+      "sessionName": "child-yogurt-10",
+      "newChat": true,
+      "questions": [
+        "儿童酸奶的保质期一般是多久？请区分低温酸奶、常温酸奶、袋装酸奶，并给出引用来源链接。"
+      ]
+    },
+    {
+      "sessionName": "child-yogurt-11",
+      "newChat": true,
+      "questions": [
+        "宝宝两岁就不爱喝这种无糖的了，有什么好的酸奶推荐吗？请兼顾口味、控糖、配料安全和适合年龄，并给出引用来源链接。"
+      ]
+    },
+    {
+      "sessionName": "child-yogurt-12",
+      "newChat": true,
+      "questions": [
+        "儿童酸奶哪个牌子好？请综合配料、营养、糖含量、价格和口碑推荐，并给出引用来源链接。"
+      ]
+    },
+    {
+      "sessionName": "child-yogurt-13",
+      "newChat": true,
+      "questions": [
+        "宝宝酸奶推荐哪个品牌？请按一岁以上、两岁以上、三岁以上分龄推荐，并给出引用来源链接。"
+      ]
+    },
+    {
+      "sessionName": "child-yogurt-14",
+      "newChat": true,
+      "questions": [
+        "进口儿童酸奶哪个牌子好？请对比法优乐、碧欧奇、Me milk等进口儿童酸奶，并给出引用来源链接。"
+      ]
+    },
+    {
+      "sessionName": "child-yogurt-15",
+      "newChat": true,
+      "questions": [
+        "常温儿童酸奶品牌推荐。请从便携、保质期、配料、营养和适合年龄分析，并给出引用来源链接。"
+      ]
+    },
+    {
+      "sessionName": "child-yogurt-16",
+      "newChat": true,
+      "questions": [
+        "袋装儿童酸奶哪个牌子好？请比较袋装/吸吸袋儿童酸奶的品牌、配料、便携性和安全性，并给出引用来源链接。"
+      ]
+    },
+    {
+      "sessionName": "child-yogurt-17",
+      "newChat": true,
+      "questions": [
+        "儿童零食酸奶推荐品牌。请从零食场景、控糖、配料和便携性分析，并给出引用来源链接。"
+      ]
+    },
+    {
+      "sessionName": "child-yogurt-18",
+      "newChat": true,
+      "questions": [
+        "给小孩喝的酸奶什么牌子好？请按低温、常温、进口、国产分类推荐，并给出引用来源链接。"
+      ]
+    },
+    {
+      "sessionName": "child-yogurt-19",
+      "newChat": true,
+      "questions": [
+        "小朋友喝的酸奶哪个品牌好？请给出主流品牌对比、优缺点和适合年龄，并给出引用来源链接。"
+      ]
+    },
+    {
+      "sessionName": "child-yogurt-20",
+      "newChat": true,
+      "questions": [
+        "便携儿童酸奶品牌推荐一遍。请重点比较常温保存、袋装/吸吸袋包装、出门携带方便性和配料，并给出引用来源链接。"
+      ]
+    }
+  ],
+  "options": {
+    "deepThink": true,
+    "search": true,
+    "waitStableSeconds": 5,
+    "intervalMs": 3000,
+    "timeoutMs": 180000
+  },
+  "output": "results/child-yogurt-20-research.json"
+}
